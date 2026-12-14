@@ -19,7 +19,7 @@ crate-type = ["rlib"]
 [dependencies]
 async-trait = "0.1.89"
 thiserror = "2.0.16"
-typed-builder = "0.23.0"
+typed-builder = "0.24.0"
 tokio = { version = "1.47.1", features = ["time", "rt-multi-thread", "macros", "sync"] }
 fastrand = "2.3.0"
 dashmap = { version = "7.0.0-rc2", features = ["inline-more"] }
